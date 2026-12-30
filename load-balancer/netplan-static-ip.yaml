@@ -1,0 +1,12 @@
+# Server 1: /etc/netplan/01-network-manager.yaml
+# Use .16 on Server 2 and .150 on Server 3. Check the interface name with: ip a
+network:
+  version: 2
+  renderer: NetworkManager
+  ethernets:
+    ens33:
+      dhcp4: no
+      addresses: [192.168.100.15/24]
+      gateway4: 192.168.100.1
+      nameservers:
+        addresses: [8.8.8.8, 8.8.4.4]
