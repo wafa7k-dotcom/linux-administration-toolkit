@@ -11,7 +11,7 @@ fi
 
 #Validate user input if an integer or not and check the range:
 
-if [[ ! $1 =~ ^[0-9]+$ ]] || [ $1 -lt 1 ] || [ $1 -gt 65535 ]; then
+if [[ ! $1 =~ ^[0-9]+$ ]] || [ "$1" -lt 1 ] || [ "$1" -gt 65535 ]; then
     echo "Error: Please enter a valid port number between 1 and 65535."
     exit 1
 fi
