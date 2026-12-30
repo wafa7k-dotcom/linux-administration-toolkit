@@ -59,7 +59,9 @@ and only Server 2 answers. Start Apache again and both servers share the traffic
 
 ## About
 
-University team project (four students) for a system administration course. Compared with
-the submitted version, the scripts were cleaned up: the email address is now a setting,
+University team project for a system administration course, by Layla Aldahami (team
+leader), Wajd Aljamal, Wafaa Alluhidan and Wareef Alsuwayeh.
+
+Compared with the submitted version, the scripts were cleaned up: the email address is now a setting,
 the unencrypted archive is removed after encryption, `top_processes.sh` lists only the
 chosen user's processes, and `user_activity.sh` reports an empty result correctly.
